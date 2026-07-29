@@ -1,0 +1,18 @@
+{
+  "core": {
+    "cmake_args": {
+            "TRITON_ENABLE_STATS": "ON",
+            "TRITON_ENABLE_METRICS": "ON",
+            "TRITON_ENABLE_METRICS_CPU": "ON",
+            "TRITON_ENABLE_METRICS_GPU": "OFF",
+            "TRITON_ENABLE_TRACING": "OFF"
+        }
+    },
+    "backends": {
+        "python": {
+            "cmake_args": {
+                "TRITON_ENABLE_TRACING": 0
+            }
+        }
+    }
+}
